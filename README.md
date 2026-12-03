@@ -78,7 +78,7 @@ employee mental health, well-being and productivity?**
                           employee well-being and `Social_Isolation_Rating`,
                           access to mental health `Access_to_Mental_Health_Resources`
                           support?                
-
+  
   Organisational support  How are access to       `Access_to_Mental_Health_Resources`,
                           mental health resources `Company_Support_for_Remote_Work`,
                           and company support     `Work_Location`
@@ -86,7 +86,8 @@ employee mental health, well-being and productivity?**
                           employee well-being and 
                           productivity across     
                           different work          
-                          arrangements?           
+                          arrangements?    
+ 
   --------------------------------------------------------------------------------------
 
 ## Dataset Overview
@@ -106,9 +107,10 @@ columns**.
                                       `Social_Isolation_Rating`
 
   Productivity                        `Productivity_Change`
-
+ 
   Organisational support              `Access_to_Mental_Health_Resources`,
                                       `Company_Support_for_Remote_Work`
+                                      
   --------------------------------------------------------------------------
 
 **Dataset source:** \[(https://docs.google.com/spreadsheets/d/1by0ZGcOqcQKCCi5G_U7aiOPEnKeqNJLO/edit?gid=2078371336#gid=2078371336)\]
