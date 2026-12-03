@@ -111,8 +111,7 @@ columns**.
                                       `Company_Support_for_Remote_Work`
   --------------------------------------------------------------------------
 
-**Dataset source:** \[Add the original dataset source or attribution
-here.\]
+**Dataset source:** \[(https://docs.google.com/spreadsheets/d/1by0ZGcOqcQKCCi5G_U7aiOPEnKeqNJLO/edit?gid=2078371336#gid=2078371336)\]
 
 ### Data quality and preparation
 
@@ -198,7 +197,7 @@ across company support ratings. - Stress-level distribution by access to
 mental health resources. - Key insights and organisational
 considerations.
 
-**Interactive report:** \[Add your Power BI report link here.\]
+**Interactive report:** \[(https://app.powerbi.com/view?r=eyJrIjoiYWVlNDFjYWYtMTU2NS00NTVmLWFiNjMtNjE4ZDk2MjJhMTZjIiwidCI6IjZmOTk4NzA1LTMzMGUtNDk4Yi1hZmEwLTJkN2ZjM2M3MTg2YSJ9)\]
 
 ## Key Findings
 
