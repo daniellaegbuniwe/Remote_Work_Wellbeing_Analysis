@@ -199,7 +199,7 @@ across company support ratings. - Stress-level distribution by access to
 mental health resources. - Key insights and organisational
 considerations.
 
-**Interactive report:** \[(https://app.powerbi.com/view?r=eyJrIjoiYWVlNDFjYWYtMTU2NS00NTVmLWFiNjMtNjE4ZDk2MjJhMTZjIiwidCI6IjZmOTk4NzA1LTMzMGUtNDk4Yi1hZmEwLTJkN2ZjM2M3MTg2YSJ9)\]
+**Interactive report:** (https://app.powerbi.com/view?r=eyJrIjoiYWVlNDFjYWYtMTU2NS00NTVmLWFiNjMtNjE4ZDk2MjJhMTZjIiwidCI6IjZmOTk4NzA1LTMzMGUtNDk4Yi1hZmEwLTJkN2ZjM2M3MTg2YSJ9)
 
 ## Key Findings
 
