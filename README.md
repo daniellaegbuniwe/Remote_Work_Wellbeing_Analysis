@@ -60,58 +60,25 @@ rating causes a particular outcome.
 **How are remote, hybrid and onsite work arrangements associated with
 employee mental health, well-being and productivity?**
 
-  --------------------------------------------------------------------------------------
-  Focus                   Investigation question  Relevant dataset columns
-  ----------------------- ----------------------- --------------------------------------
-  Mental health           How are work            `Work_Location`,
-                          arrangements associated `Mental_Health_Condition`
-                          with reported mental    
-                          health conditions?      
-
-  Well-being              How do stress, social   `Work_Location`, `Stress_Level`,
-                          isolation and work-life `Social_Isolation_Rating`,
-                          balance differ across   `Work_Life_Balance_Rating`
-                          work arrangements?      
-
-  Productivity            How does productivity   `Productivity_Change`, `Stress_Level`,
-                          change relate to        `Work_Life_Balance_Rating`,
-                          employee well-being and `Social_Isolation_Rating`,
-                          access to mental health `Access_to_Mental_Health_Resources`
-                          support?                
-  
-  Organisational support  How are access to       `Access_to_Mental_Health_Resources`,
-                          mental health resources `Company_Support_for_Remote_Work`,
-                          and company support     `Work_Location`
-                          associated with         
-                          employee well-being and 
-                          productivity across     
-                          different work          
-                          arrangements?    
+ | Focus | Investigation question | Relevant dataset columns |
+|---|---|---|
+| Mental health | How are work arrangements associated with reported mental health conditions? | `Work_Location`, `Mental_Health_Condition` |
+| Well-being | How do stress, social isolation and work-life balance differ across work arrangements? | `Work_Location`, `Stress_Level`, `Social_Isolation_Rating`, `Work_Life_Balance_Rating` |
+| Productivity | How does productivity change relate to employee well-being and access to mental health support? | `Productivity_Change`, `Stress_Level`, `Work_Life_Balance_Rating`, `Social_Isolation_Rating`, `Access_to_Mental_Health_Resources` |
+| Organisational support | How are access to mental health resources and company support associated with employee well-being and productivity? | `Access_to_Mental_Health_Resources`, `Company_Support_for_Remote_Work`, `Work_Location` |
  
-  --------------------------------------------------------------------------------------
-
 ## Dataset Overview
 
 The analysis uses a dataset containing **5,000 employee records and 20
 columns**.
 
-  --------------------------------------------------------------------------
-  Category                            Variables
-  ----------------------------------- --------------------------------------
-  Work arrangement                    `Work_Location`
-
-  Mental health                       `Mental_Health_Condition`,
-                                      `Stress_Level`
-
-  Well-being                          `Work_Life_Balance_Rating`,
-                                      `Social_Isolation_Rating`
-
-  Productivity                        `Productivity_Change`
- 
-  Organisational support              `Access_to_Mental_Health_Resources`,
-                                      `Company_Support_for_Remote_Work`
-                                      
-  --------------------------------------------------------------------------
+  | Category | Variables |
+|---|---|
+| Work arrangement | `Work_Location` |
+| Mental health | `Mental_Health_Condition`, `Stress_Level` |
+| Well-being | `Work_Life_Balance_Rating`, `Social_Isolation_Rating` |
+| Productivity | `Productivity_Change` |
+| Organisational support | `Access_to_Mental_Health_Resources`, `Company_Support_for_Remote_Work` |
 
 **Dataset source:** \[(https://docs.google.com/spreadsheets/d/1by0ZGcOqcQKCCi5G_U7aiOPEnKeqNJLO/edit?gid=2078371336#gid=2078371336)\]
 
@@ -208,11 +175,11 @@ considerations.
 The distribution of recorded mental health response categories is
 relatively similar across remote, hybrid and onsite employees.
 
-  Work arrangement     Anxiety   Burnout   Depression   None\*
-  ------------------ --------- --------- ------------ --------
-  Hybrid                 26.0%     24.3%        25.5%    24.3%
-  Onsite                 24.9%     27.0%        25.2%    23.0%
-  Remote                 25.8%     25.6%        24.1%    24.5%
+ | Work arrangement | Anxiety | Burnout | Depression | None |
+|---|---:|---:|---:|---:|
+| Hybrid | 26.0% | 24.3% | 25.5% | 24.3% |
+| Onsite | 24.9% | 27.0% | 25.2% | 23.0% |
+| Remote | 25.8% | 25.6% | 24.1% | 24.5% |
 
 Onsite employees have the highest proportion of burnout responses,
 although the difference is modest.
@@ -297,20 +264,18 @@ interventions tested by this dataset.
 ## Repository Structure
 
 ``` text
+## Repository Structure
+
+```text
 remote-work-wellbeing-analysis/
 │
 ├── README.md
-│
 ├── assets/
 │   ├── header-banner.png
 │   ├── dashboard-page-1-the-big-picture.png
-│   ├── dashboard-page-2-beyond-work-location.png
-│   ├── excel-work-preview.png		
-│   └── data-dictionary-preview.png
-│
+│   └── dashboard-page-2-beyond-work-location.png
 ├── excel/
 │   └── remote-work-mental-health.xlsx
-│
 └── sql/
     └── remote_work_analysis.sql
 ```
